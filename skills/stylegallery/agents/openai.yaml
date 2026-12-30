@@ -1,0 +1,4 @@
+interface:
+  display_name: "StyleGallery"
+  short_description: "StyleGallery 기반 UI·UX 조사, 도구 선택과 화면 검증"
+  default_prompt: "$stylegallery를 사용해 이 UI의 근거와 대안을 조사하고, 요청 범위에 맞춰 개선·검증해줘."

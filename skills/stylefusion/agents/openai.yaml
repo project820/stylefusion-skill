@@ -1,0 +1,4 @@
+interface:
+  display_name: "StyleFusion"
+  short_description: "StyleGallery·Mobbin·21st.dev로 UI를 설계하고 검증합니다"
+  default_prompt: "$stylefusion으로 이 화면을 개선하고 실제 사용 흐름을 검증해줘."
